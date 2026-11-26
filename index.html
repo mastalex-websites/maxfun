@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>MAX FUN Planeta zabawy | Najnowocześniejsza sala zabaw w Olsztynie</title>
+  <meta name="description" content="Najnowocześniejsza sala zabaw w Olsztynie! Max Fun to automaty do gier, trampoliny, gokarty, VR i wiele więcej. Świetna zabawa dla dzieci i dorosłych. Sprawdź naszą ofertę!">
+  <link rel="canonical" href="https://maxfun.pl/">
+  <meta property="og:image" content="https://maxfun.pl/wp-content/uploads/2025/03/cropped-ikona.webp">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <link rel="icon" href="https://maxfun.pl/wp-content/uploads/2025/03/cropped-ikona-32x32.webp" sizes="32x32">
+  <link rel="icon" href="https://maxfun.pl/wp-content/uploads/2025/03/cropped-ikona-192x192.webp" sizes="192x192">
+  <link rel="apple-touch-icon" href="https://maxfun.pl/wp-content/uploads/2025/03/cropped-ikona-180x180.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Czcionki: Corben 700 – miękki, gruby szeryf w duchu „Pure Imagination” (ref. 1), z pełnymi polskimi znakami
+       (Caprasimo ich nie ma); Poppins – nawigacja, przyciski i tekst (ref. 1) -->
+  <link href="https://fonts.googleapis.com/css2?family=Corben:wght@700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="img/hero-desktop.webp" media="(min-width: 761px)">
+  <link rel="preload" as="image" href="img/hero-mobile.webp" media="(max-width: 760px)">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <a class="skip" href="#o-nas">Przejdź do treści</a>
+
+  <!-- NAWIGACJA (ref. 1: linki po lewej, logo na środku, kremowe pigułki po prawej) -->
+  <header class="nav" id="top">
+    <nav class="nav__left" aria-label="Menu główne">
+      <a href="#top">Strona główna</a>
+      <a href="#atrakcje">Atrakcje</a>
+      <a href="#cennik">Cennik</a>
+      <div class="dropdown">
+        <button class="dropdown__btn" type="button" aria-expanded="false" aria-controls="menu-oferta">Oferta <span aria-hidden="true">▾</span></button>
+        <div class="dropdown__panel" id="menu-oferta">
+          <div class="dropdown__col">
+            <p class="dropdown__head">Oferty</p>
+            <a href="warsztaty-mikolajkowe.html">Warsztaty Mikołajkowe <span class="tag">NOWE</span></a>
+            <a href="oferta-urodzinowa.html">Urodzinowa</a>
+            <a href="oferta-grupowa.html">Grupowa</a>
+            <a href="pakiet-mikolajkowy.html">Pakiet Mikołajkowy</a>
+          </div>
+          <div class="dropdown__col">
+            <p class="dropdown__head">Nocowanki</p>
+            <a href="nocowanka-mikolajkowa.html">Mikołajkowa <span class="tag">NOWE</span></a>
+            <a href="nocowanka-integracyjna.html">Integracyjna</a>
+            <a href="nocowanka-andrzejkowa.html">Andrzejkowa</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <a class="nav__logo" href="#top"><img src="https://maxfun.pl/wp-content/uploads/2025/03/max-fun-logo-alpha.webp" alt="MAX FUN Planeta zabawy" width="1000" height="370"></a>
+    <div class="nav__right">
+      <a class="pill" href="max-fun-cafe.html">Kawiarnia</a>
+      <a class="pill" href="#kontakt">Kontakt</a>
+      <button class="burger" type="button" aria-label="Otwórz menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <nav aria-label="Menu mobilne">
+      <a href="#top">Strona główna</a>
+      <a href="#atrakcje">Atrakcje</a>
+      <a href="#cennik">Cennik</a>
+      <p class="mobile-menu__head">Oferty</p>
+      <a href="warsztaty-mikolajkowe.html">Warsztaty Mikołajkowe <span class="tag">NOWE</span></a>
+      <a href="oferta-urodzinowa.html">Urodzinowa</a>
+      <a href="oferta-grupowa.html">Grupowa</a>
+      <a href="pakiet-mikolajkowy.html">Pakiet Mikołajkowy</a>
+      <p class="mobile-menu__head">Nocowanki</p>
+      <a href="nocowanka-mikolajkowa.html">Mikołajkowa <span class="tag">NOWE</span></a>
+      <a href="nocowanka-integracyjna.html">Integracyjna</a>
+      <a href="nocowanka-andrzejkowa.html">Andrzejkowa</a>
+      <a href="max-fun-cafe.html">Kawiarnia</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+  </div>
+
+  <main>
+    <!-- HERO (ref. 1: data nad tytułem, dwuwierszowy tytuł z tęczowym cieniem, kremowa pigułka,
+         opis w lewym dolnym rogu z okrągłym przyciskiem, postać po prawej, falisty kremowy grunt) -->
+    <section class="hero hero--video" aria-label="Planeta zabawy">
+      <!-- wideo tła z oryginalnej strony głównej maxfun.pl (te same dwa pliki, w tej samej kolejności) -->
+      <video class="hero__bg" autoplay muted loop playsinline preload="auto" poster="img/hero-desktop.webp" aria-hidden="true">
+        <source type="video/mp4" src="https://maxfun.pl/wp-content/uploads/2025/04/filmik-na-tlo-1.mp4">
+        <source type="video/webm" src="https://maxfun.pl/wp-content/uploads/2025/04/tlo.webm">
+      </video>
+      <div class="hero__content">
+        <p class="hero__date">Poniedziałek – Niedziela · 9:00 – 21:00</p>
+        <p class="hero__place">Olsztyn, Juliana Tuwima 25</p>
+        <p class="hero__title"><span>Planeta</span> <span>Zabawy</span></p>
+        <a class="pill pill--hero" href="#atrakcje">Zobacz atrakcje</a>
+      </div>
+      <img class="hero__max" src="img/max-macha.webp" alt="" aria-hidden="true" width="529" height="800">
+    </section>
+
+    <!-- O NAS – trzy części. Układy z wzorców klienta (FATNINJA, Dinosaur), styl jak w „Atrakcjach”:
+         krem i fiolet nocnego nieba, Corben z tęczowym cieniem, postacie 3D, okrągłe różowe przyciski.
+         Tekst oryginalny, słowo w słowo i w tej samej kolejności. -->
+
+    <!-- 1. KTO (wzór FATNINJA: nagłówek na środku, pod nim jedno zdanie, postać pośrodku na gruncie,
+         po bokach dymki – zdanie czyta się od lewej do prawej przez grupę dzieci) -->
+    <section class="mf mf-who" id="o-nas">
+      <svg class="hero-wave" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 H1440 V52 C 1350 60 1250 88 1110 92 C 960 96 860 50 700 34 C 560 20 450 36 330 82 C 230 120 150 168 0 170 Z"/></svg>
+      <div class="mf-who__head" data-reveal>
+        <h1 class="mf-who__h1">
+          <span class="mf-who__pre">Max Fun –</span>
+          <span class="mf-who__big">najnowocześniejsza</span>
+          <span class="mf-who__end">sala zabaw w&nbsp;Olsztynie</span>
+        </h1>
+        <p class="mf-who__lead">MaxFun to miejsce stworzone zarówno</p>
+      </div>
+      <div class="mf-who__stage" data-reveal>
+        <p class="mf-bubble mf-bubble--l">dla najmłodszych,</p>
+        <img class="mf-who__crew" src="img/max-grupa.webp" alt="" aria-hidden="true" width="800" height="559" loading="lazy">
+        <p class="mf-bubble mf-bubble--r">jak i starszych dzieci –</p>
+      </div>
+      <svg class="mf-ground" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 64 C 160 40 330 30 520 42 C 700 54 820 70 1000 58 C 1170 47 1300 40 1440 52 L1440 120 L0 120 Z"/></svg>
+    </section>
+
+    <!-- 2. CO (wzór Dinosaur „We can help!”: karta z trzema kolumnami, kolorowa plama z nagłówkiem
+         wychodzi zza lewego górnego rogu, postacie wyglądają zza karty) -->
+    <section class="mf mf-offer">
+      <div class="mf-offer__wrap" data-reveal>
+        <img class="mf-offer__peek" src="img/rodzice.webp" alt="" aria-hidden="true" width="824" height="900" loading="lazy">
+        <div class="mf-offer__card">
+          <h2 class="mf-offer__h2"><span class="mf-offer__pre">każdy znajdzie tu</span> <span class="mf-offer__big">coś dla siebie!</span></h2>
+          <div class="mf-offer__cols">
+            <div class="mf-col">
+              <img class="mf-col__img" src="img/joystick.webp" alt="" aria-hidden="true" width="485" height="566" loading="lazy">
+              <p class="mf-col__title">W cenie biletu zapewniamy dostęp do różnorodnych automatów do gier,</p>
+              <p class="mf-col__text">które gwarantują świetną zabawę dla każdego.</p>
+            </div>
+            <div class="mf-col">
+              <img class="mf-col__img" src="img/gogle-vr.webp" alt="" aria-hidden="true" width="598" height="368" loading="lazy">
+              <p class="mf-col__title">Dodatkowo można skorzystać z emocjonujących atrakcji, takich jak</p>
+              <p class="mf-col__tags">
+                <span class="mf-chip mf-chip--pink"><img src="img/zik-vr.webp" alt="" aria-hidden="true" width="600" height="477" loading="lazy">VR,</span>
+                <span class="mf-chip mf-chip--violet"><img src="img/zik-kierownica.webp" alt="" aria-hidden="true" width="547" height="568" loading="lazy">symulatory jazdy</span>
+                <span class="mf-chip mf-chip--gold"><img src="img/zik-gokart.webp" alt="" aria-hidden="true" width="600" height="431" loading="lazy">oraz gokarty.</span>
+              </p>
+            </div>
+            <div class="mf-col">
+              <img class="mf-col__img" src="img/filizanka.webp" alt="" aria-hidden="true" width="650" height="520" loading="lazy">
+              <p class="mf-col__title">Po aktywnej zabawie zapraszamy do naszej kawiarni,</p>
+              <p class="mf-col__text">gdzie rodzice mogą odpocząć przy kawie, a dzieci skosztować pysznych przekąsek.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. KIEDY (wzór Dinosaur „Like what you see?”: sekcja z organiczną górną krawędzią,
+         napis z małych i dużych słów, przyciski pod spodem, postacie po bokach; fala w „Atrakcje”) -->
+    <section class="mf mf-when">
+      <svg class="mf-when__edge" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 H1440 V118 C 1380 78 1300 44 1196 46 C 1080 48 1010 104 900 98 C 780 92 680 24 520 20 C 380 16 300 52 220 92 C 140 132 70 156 0 160 Z"/></svg>
+      <img class="mf-when__planet" src="img/planeta.webp" alt="" aria-hidden="true" width="634" height="431" loading="lazy">
+      <img class="mf-when__star" src="img/gwiazda.webp" alt="" aria-hidden="true" width="548" height="568" loading="lazy">
+      <div class="mf-when__in" data-reveal>
+        <p class="mf-when__h">
+          <span class="mf-when__row"><span class="mf-when__big">Zapraszamy</span> <span class="mf-when__small">od poniedziałku do niedzieli</span></span>
+          <span class="mf-when__row"><span class="mf-when__small">w godzinach</span> <span class="mf-when__big">9:00 - 21:00</span></span>
+        </p>
+        <div class="mf-when__cta">
+          <a class="play" href="#cennik"><span class="play__btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 8h18v3a2 2 0 0 0 0 4v3H3v-3a2 2 0 0 0 0-4z"/></svg></span>Sprawdź cennik</a>
+          <a class="play" href="#kontakt"><span class="play__btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>Jak dojechać</a>
+        </div>
+      </div>
+      <svg class="mf-when__wave" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true"><path d="M0 170 C 150 168 230 120 330 82 C 450 36 560 20 700 34 C 860 50 960 96 1110 92 C 1250 88 1350 60 1440 52 L1440 220 L0 220 Z"/></svg>
+    </section>
+
+    <!-- ATRAKCJE (ref. 3, strona postaci: biała kolumna z cieniem na żółtym tle, ukośne żółte pasy,
+         „meet” + wielka nazwa, akapit, okrągły przycisk na krawędzi pasa, postać naprzemiennie
+         po prawej i lewej, na końcu kolaż zdjęć w białych ramkach) -->
+    <section class="zones" id="atrakcje">
+      <div class="zones__col">
+        <!-- nagłówek jako szyld z żarówkami nad wejściem do salonu gier -->
+        <h2 class="zones__title"><span class="zones__pre">poznaj</span> <span class="zones__marquee">Atrakcje</span></h2>
+
+        <article class="zone">
+          <div class="zone__text" data-reveal>
+            <h3><span class="zone__pre">Strefa</span> <span class="zone__name">Automatów i VR</span></h3>
+            <p>Spokojnie, mam to! …chyba. Gogle na nos, kontroler w dłoń i można zwiedzać światy, do których nie dojedzie żaden autobus.</p>
+            <a class="play" href="strefa-automatow-i-vr.html"><span class="play__btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></svg></span>Zobacz więcej</a>
+          </div>
+          <div class="zone__char zone__char--vr" aria-hidden="true"><img src="img/strefa-vr.webp" alt="" loading="lazy" onerror="this.onerror=null;this.src='img/gogle-vr.webp'"></div>
+        </article>
+
+        <article class="zone zone--band zone--flip">
+          <div class="zone__text" data-reveal>
+            <h3><span class="zone__pre">Strefa</span> <span class="zone__name">Trampolin</span></h3>
+            <p>Tata miał tylko sprawdzić, czy bezpiecznie. Sprawdza już trzeci kwadrans.</p>
+            <a class="play" href="strefa-trampolin.html"><span class="play__btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></svg></span>Zobacz więcej</a>
+          </div>
+          <div class="zone__char" aria-hidden="true"><img src="img/strefa-trampoliny.webp" alt="" width="650" height="900" loading="lazy"></div>
+        </article>
+
+        <article class="zone">
+          <div class="zone__text" data-reveal>
+            <h3><span class="zone__pre">Strefa</span> <span class="zone__name">Bawialni</span></h3>
+            <p>Jeszcze raz! I jeszcze raz! I… Zjeżdżalnie, siatki i tunele, z których nikt nie chce wychodzić.</p>
+            <a class="play" href="strefa-bawialni.html"><span class="play__btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></svg></span>Zobacz więcej</a>
+          </div>
+          <div class="zone__char" aria-hidden="true"><img src="img/strefa-bawialnia.webp" alt="" width="900" height="900" loading="lazy"></div>
+        </article>
+
+        <article class="zone zone--band zone--flip">
+          <div class="zone__text" data-reveal>
+            <h3><span class="zone__pre">Strefa</span> <span class="zone__name">Gokartów</span></h3>
+            <p>Hamulec? Pierwsze słyszę. Na torze liczy się uśmiech na mecie – i to, kto pierwszy pomacha z podium.</p>
+            <a class="play" href="strefa-gokartow.html"><span class="play__btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></svg></span>Zobacz więcej</a>
+          </div>
+          <div class="zone__char" aria-hidden="true"><img src="img/strefa-gokarty.webp" alt="" width="900" height="813" loading="lazy"></div>
+        </article>
+
+        <article class="zone">
+          <div class="zone__text" data-reveal>
+            <h3><span class="zone__pre">Max Fun</span> <span class="zone__name">Cafe</span></h3>
+            <p>Mama ładuje baterie. Prosimy nie przeszkadzać – chyba że z ciastkiem.</p>
+            <a class="play" href="max-fun-cafe.html"><span class="play__btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></svg></span>Zobacz więcej</a>
+          </div>
+          <div class="zone__char" aria-hidden="true"><img src="img/strefa-cafe.webp" alt="" width="900" height="900" loading="lazy"></div>
+        </article>
+
+        <article class="zone zone--band zone--flip">
+          <div class="zone__text" data-reveal>
+            <h3><span class="zone__pre">Strefa</span> <span class="zone__name">Bilard &amp; Dart</span></h3>
+            <p>Dziesiątka! Tata, patrz i się ucz. Stoły bilardowe i elektroniczne tarcze czekają na rewanż.</p>
+            <a class="play" href="strefa-bilard-dart.html"><span class="play__btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></svg></span>Zobacz więcej</a>
+          </div>
+          <div class="zone__char" aria-hidden="true"><img src="img/strefa-bilard.webp" alt="" width="900" height="818" loading="lazy"></div>
+        </article>
+
+        <!-- kolaż zdjęć (dół ref. 3) – CHWILOWO UKRYTY na prośbę klienta; żeby przywrócić, usuń znaczniki komentarza
+        <div class="collage">
+          <a class="photo photo--1" href="strefa-automatow-i-vr.html"><img src="https://maxfun.pl/wp-content/uploads/2025/03/strefa-vr.webp" alt="Nowoczesne symulatory VR w sali zabaw MaxFun. Futurystyczne stanowiska z podświetleniem LED, wyposażone w wygodne fotele i gogle wirtualnej rzeczywistości, oferujące immersyjne doznania." width="700" height="500" loading="lazy"></a>
+          <a class="photo photo--2" href="strefa-trampolin.html"><img src="https://maxfun.pl/wp-content/uploads/2025/03/strefa-trampolin-atrakcje.webp" alt="Dzieci skaczące na trampolinach w największej sali zabaw w Olsztynie" width="700" height="500" loading="lazy"></a>
+          <a class="photo photo--3" href="strefa-bawialni.html"><img src="https://maxfun.pl/wp-content/uploads/2025/03/strefa-bawialni.webp" alt="Strefa bawialni w sali zabaw MaxFun. Kolorowe, futurystyczne zjeżdżalnie otoczone siatką zabezpieczającą, neonowe oświetlenie i nowoczesny wystrój tworzący dynamiczną przestrzeń do zabawy." width="700" height="500" loading="lazy"></a>
+          <a class="photo photo--4" href="strefa-gokartow.html"><img src="https://maxfun.pl/wp-content/uploads/2025/03/tor-dla-gokartow.webp" alt="Dwa gokarty na torze w sali zabaw MaxFun. Nowoczesne pojazdy na wyznaczonej trasie, otoczone neonowym oświetleniem, zapewniające ekscytującą i dynamiczną rozrywkę." width="700" height="500" loading="lazy"></a>
+          <a class="photo photo--5" href="max-fun-cafe.html"><img src="https://maxfun.pl/wp-content/uploads/2025/03/max-fun-cafe-1.webp" alt="Stylowa kawiarnia w sali zabaw MaxFun. Przestronne wnętrze z wygodnymi, kolorowymi fotelami, drewnianymi stolikami i dekoracją przedstawiającą panoramę miasta, tworzące przytulną atmosferę do odpoczynku." width="700" height="500" loading="lazy"></a>
+          <a class="photo photo--6" href="strefa-bilard-dart.html"><img src="https://maxfun.pl/wp-content/uploads/2025/03/strefa-bilarddart-1.webp" alt="Strefa Bilard &amp; Dart w sali zabaw MaxFun. Dwa nowoczesne stoły bilardowe, elektroniczne tarcze do darta oraz automat do gier, tworzące idealne miejsce do relaksu i rywalizacji." width="700" height="500" loading="lazy"></a>
+        </div>
+        -->
+      </div>
+    </section>
+
+    <!-- CENNIK – układ wzorca FATNINJA: nagłówek na środku, postać pośrodku stojąca na gruncie,
+         po lewej karty, po prawej wysoki panel z liczbami. Styl jak w „Atrakcjach”: fiolet nocnego nieba,
+         Corben, złote ceny, postać 3D. Teksty z oryginału, nic dopisanego. -->
+    <section class="pricing pc" id="cennik">
+      <svg class="wave wave--band" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="bandFill" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#30137a"/><stop offset="1" stop-color="#5e26ad"/></linearGradient></defs><path fill="url(#bandFill)" d="M0 170 C 150 168 230 120 330 82 C 450 36 560 20 700 34 C 860 50 960 96 1110 92 C 1250 88 1350 60 1440 52 L1440 220 L0 220 Z"/></svg>
+      <h2 class="pc__title" data-reveal>Cennik</h2>
+      <div class="pc__stage" data-reveal>
+        <div class="pc__tickets">
+          <article class="pc-ticket">
+            <h3>Poniedziałek - Czwartek</h3>
+            <p class="pc-ticket__price">45 zł</p>
+            <p class="pc-ticket__note">Bilet całodzienny</p>
+          </article>
+          <article class="pc-ticket pc-ticket--2">
+            <h3>Piątek - Niedziela/Święta</h3>
+            <p class="pc-ticket__price">55 zł</p>
+            <p class="pc-ticket__note">Bilet całodzienny</p>
+          </article>
+        </div>
+        <img class="pc__max" src="img/max-regulamin.webp" alt="" aria-hidden="true" width="482" height="800" loading="lazy">
+        <div class="pc-stats">
+          <p class="pc-stat"><strong>DARMOWE</strong> <span>wejście dla dwóch opiekunów / rodziców</span></p>
+          <p class="pc-stat pc-stat--coin"><img src="img/zeton.webp" alt="" aria-hidden="true" width="496" height="543" loading="lazy"><span>Automaty na żetony w cenie biletu</span></p>
+          <p class="pc-stats__label">Zniżki:</p>
+          <p class="pc-stat pc-stat--rev"><span>Karta Dużej Rodziny</span> <strong>-15%</strong></p>
+          <p class="pc-stat pc-stat--rev"><span>Dzieci z niepełnosprawnością</span> <strong>-50%</strong></p>
+          <p class="pc-stats__note">Ważne po okazaniu dokumentu dziecka!</p>
+        </div>
+      </div>
+      <!-- grunt, na którym stoi postać – kremowa krawędź następnego pasa -->
+      <svg class="pc-ground" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 64 C 160 40 330 30 520 42 C 700 54 820 70 1000 58 C 1170 47 1300 40 1440 52 L1440 120 L0 120 Z"/></svg>
+    </section>
+
+    <!-- CENNIK, atrakcje płatne osobno – wzór Artisan: rząd okrągłych talerzyków, pod każdym nazwa i cena -->
+    <div class="pc-extra">
+      <ul class="pc-extra__list" data-reveal>
+        <li class="pc-dot pc-dot--violet"><span class="pc-dot__disc"><img src="img/zik-vr.webp" alt="" aria-hidden="true" width="600" height="477" loading="lazy"></span><h3>VR - Wirtualna rzeczywistość</h3><p><strong>9 zł</strong> - sesja - 1 osoba</p></li>
+        <li class="pc-dot pc-dot--gold"><span class="pc-dot__disc"><img src="img/zik-gokart.webp" alt="" aria-hidden="true" width="600" height="431" loading="lazy"></span><h3>Gokarty</h3><p><strong>6 zł</strong> - 5 minut jazdy po torze</p></li>
+        <li class="pc-dot pc-dot--pink"><span class="pc-dot__disc"><img src="img/zik-kierownica.webp" alt="" aria-hidden="true" width="547" height="568" loading="lazy"></span><h3>Symulator jazdy samochodem</h3><p><strong>6 zł</strong> - 10 minut jazdy</p></li>
+        <li class="pc-dot pc-dot--violet"><span class="pc-dot__disc"><img src="img/zik-kask.webp" alt="" aria-hidden="true" width="548" height="590" loading="lazy"></span><h3>Symulator jazdy wyścigowej</h3><p><strong>9 zł</strong> - 7 minut jazdy</p></li>
+        <li class="pc-dot pc-dot--gold"><span class="pc-dot__disc"><img src="img/zik-drop.webp" alt="" aria-hidden="true" width="536" height="600" loading="lazy"></span><h3>Drop VR</h3><p><strong>9 zł</strong> - sesja - 1 osoba</p></li>
+        <li class="pc-dot pc-dot--pink"><span class="pc-dot__disc"><img src="img/zik-motor.webp" alt="" aria-hidden="true" width="600" height="556" loading="lazy"></span><h3>Motor VR 360°</h3><p><strong>9 zł</strong> - sesja - 1 osoba</p></li>
+      </ul>
+      <svg class="pc-extra__wave" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true"><path d="M0 170 C 150 168 230 120 330 82 C 450 36 560 20 700 34 C 860 50 960 96 1110 92 C 1250 88 1350 60 1440 52 L1440 220 L0 220 Z"/></svg>
+    </div>
+
+    <!-- WYDARZENIA – układ wzorca Things („Log Book”): nagłówek z lewej, rząd kart, pierwsza szeroka
+         (plakat obok tekstu), dwie węższe (obraz nad tekstem). Styl jak w „Atrakcjach”. -->
+    <section class="evb" id="wydarzenia">
+      <h2 class="evb__title" data-reveal>Nadchodzące wydarzenia</h2>
+      <div class="evb__row" data-reveal>
+        <article class="evb-card evb-card--wide">
+          <a class="evb-card__media" href="nocowanka-mikolajkowa.html"><img src="https://maxfun.pl/wp-content/uploads/2026/11/Nocowanka-Mikolajkowa-683x1024.jpg" alt="Nocowanka Mikołajkowa" width="683" height="1024" loading="lazy"></a>
+          <div class="evb-card__body">
+            <p class="evb-card__tag">5 gru</p>
+            <h3>Nocowanka Mikołajkowa – 5 grudnia, 2026</h3>
+            <a class="play" href="nocowanka-mikolajkowa.html"><span class="play__btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></svg></span>Zobacz więcej</a>
+          </div>
+        </article>
+        <article class="evb-card evb-card--gold">
+          <p class="evb-card__tag">6 gru</p>
+          <a class="evb-card__media" href="warsztaty-mikolajkowe.html"><img src="https://maxfun.pl/wp-content/uploads/2026/11/mikolajki-maxfun-853x1024.jpg" alt="Warsztaty Mikołajkowe" width="853" height="1024" loading="lazy"></a>
+          <h3>Warsztaty Mikołajkowe – 6 grudnia, 2026, 10:00 am</h3>
+          <a class="play" href="warsztaty-mikolajkowe.html"><span class="play__btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></svg></span>Zobacz więcej</a>
+        </article>
+        <article class="evb-card evb-card--pink">
+          <p class="evb-card__tag">Nocowanki</p>
+          <div class="evb-card__media evb-card__media--char"><img src="img/max-nocowanka.webp" alt="" aria-hidden="true" width="800" height="746" loading="lazy"></div>
+          <p class="evb-card__title">Nocowanka? Spanie zostawiamy na sam koniec.</p>
+          <a class="play" href="nocowanka-integracyjna.html"><span class="play__btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></svg></span>Integracyjna</a>
+        </article>
+      </div>
+      <!-- fala: płynne przejście z wydarzeń w grafitową stopkę -->
+      <svg class="ev-wave" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true"><path d="M0 170 C 150 168 230 120 330 82 C 450 36 560 20 700 34 C 860 50 960 96 1110 92 C 1250 88 1350 60 1440 52 L1440 220 L0 220 Z"/></svg>
+    </section>
+  </main>
+
+  <!-- STOPKA – trzy wzorce: zdanie z obrazkami w tekście i przedmiotami po bokach (Things),
+       trzy kolumny z obrazem pośrodku – tu mapa dojazdu (Artisan), logo na środku na samym dole (Storynest).
+       Ta sama stopka jest na podstronach (tam z falą u góry, klasa ft--wave). -->
+  <footer class="ft" id="kontakt">
+    <img class="ft__float ft__float--l" src="img/bila.webp" alt="" aria-hidden="true" width="478" height="480" loading="lazy">
+    <img class="ft__float ft__float--r" src="img/rzutka.webp" alt="" aria-hidden="true" width="550" height="579" loading="lazy">
+    <p class="ft__say" data-reveal>Najnowocześniejsza sala zabaw w Olsztynie! Automaty do gier<img src="img/joystick.webp" alt="" aria-hidden="true" width="485" height="566" loading="lazy">, trampoliny, strefa VR<img src="img/zik-vr.webp" alt="" aria-hidden="true" width="600" height="477" loading="lazy">, gokarty<img src="img/zik-gokart.webp" alt="" aria-hidden="true" width="600" height="431" loading="lazy"> i wiele więcej – świetna zabawa dla małych i dużych. <span class="ft__go">Zapraszamy!</span></p>
+    <div class="ft__grid">
+      <div class="ft__col">
+        <h3 class="ft__label">KONTAKT:</h3>
+        <p class="ft__mail">E-mail: <a href="mailto:urodziny.olsztyn@maxfun.pl">urodziny.olsztyn@maxfun.pl</a></p>
+        <p class="ft__tel"><span>Tel:</span> <a href="tel:+48536435685">536 435 685</a></p>
+        <p class="ft__tel"><span>Tel:</span> <a href="tel:+48730332282">730 332 282</a></p>
+        <h3 class="ft__label">ADRES:</h3>
+        <p class="ft__addr">Max Fun Olsztyn<br>Górny parking Leroy Merlin<br>Juliana Tuwima 25<br>10-747 Olsztyn</p>
+      </div>
+      <div class="ft__map">
+        <iframe title="Mapa dojazdu – Max Fun Planeta Zabawy Olsztyn" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2358.8597162072333!2d20.48138607685928!3d53.75638097241109!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46e279ced1c53c73%3A0x64fe2d8a7353c7f1!2sMax%20Fun%20Planeta%20Zabawy%20Olsztyn!5e0!3m2!1spl!2spl!4v1742578694675!5m2!1spl!2spl" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+      <div class="ft__col">
+        <h3 class="ft__label">GODZINY OTWARCIA:</h3>
+        <ul class="ft__hours">
+          <li><span>Poniedziałek:</span> 9:00 – 21:00</li>
+          <li><span>Wtorek:</span> 9:00 – 21:00</li>
+          <li><span>Środa:</span> 9:00 – 21:00</li>
+          <li><span>Czwartek:</span> 9:00 – 21:00</li>
+          <li><span>Piątek:</span> 9:00 – 21:00</li>
+          <li><span>Sobota:</span> 9:00 – 21:00</li>
+          <li><span>Niedziela:</span> 9:00 – 21:00</li>
+        </ul>
+        <h3 class="ft__label">DOKUMENTY DO POBRANIA:</h3>
+        <p class="ft__docs">
+          <a class="ft__doc" href="regulaminy-do-pobrania.html">REGULAMINY DO POBRANIA</a>
+          <a class="ft__doc" href="https://maxfun.pl/wp-content/uploads/2025/04/formularz.pdf">FORMULARZ ZGODY RODZICA/ OPIEKUNA</a>
+        </p>
+      </div>
+    </div>
+    <div class="ft__end">
+      <img class="ft__logo" src="https://maxfun.pl/wp-content/uploads/2025/03/max-fun-logo-alpha.webp" alt="logo max fun" width="1000" height="370" loading="lazy">
+      <a href="polityka-prywatnosci.html">Polityka prywatności</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
